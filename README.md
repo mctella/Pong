@@ -1,6 +1,6 @@
 # Pong
 
-A Classic Pong implementation written in C++ using ++[T1tanEngine](https://github.com/mctella/T1tanEngine)** (SDL2).
+A Classic Pong implementation written in C++ using `T1tanEngine` (SDL2).
 Built as an early integration test for core engine subsystem.
 
 ![Pong Gameplay](https://github.com/user-attachments/assets/d9eca50a-1b53-4f0c-b21e-5ea6836e9b6f)
